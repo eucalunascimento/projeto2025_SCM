@@ -1,1 +1,4 @@
 N„o È possÌvel inicializar o dispositivo PRN
+
+def atualizar_operacoes():
+    print("Novas instru√ß√µes de implementa√ß√£o registradas.")
